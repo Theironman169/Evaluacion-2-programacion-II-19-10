@@ -289174,6 +289174,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2555189700400590051, guid: 00e565466f7d9fd4b89671372aad293a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.63
+      objectReference: {fileID: 0}
     - target: {fileID: 3335708729683004447, guid: 00e565466f7d9fd4b89671372aad293a, type: 3}
       propertyPath: m_LocalPosition.x
       value: -73.38576
@@ -289219,7 +289223,8 @@ PrefabInstance:
       value: Audio Source
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 3000465149348350758, guid: 00e565466f7d9fd4b89671372aad293a, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 00e565466f7d9fd4b89671372aad293a, type: 3}
